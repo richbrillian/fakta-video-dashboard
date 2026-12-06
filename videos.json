@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-06T13:56:22.937975Z",
+ "updated": "2026-12-06T14:27:22.763719Z",
  "videos": [
+  {
+   "id": "E59afK7BjsE",
+   "judul": "3 Level Orang Pas Pindahan, Kamu Yang Mana? 😭 #Shorts",
+   "terbit": "2026-12-06T14:22:11Z",
+   "privacy": "unlisted",
+   "durasi": "PT51S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "d00UzVym9SU",
    "judul": "BSU 2026 Dipotong: Rp900 Ribu Jadi Rp600 Ribu #Shorts",
    "terbit": "2026-12-06T12:13:28Z",
    "privacy": "public",
    "durasi": "PT1M7S",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT20S",
    "views": 35,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "h2tdmeDNf9k",
-   "judul": "Awalnya rusak parah… tapi hasil setelah diperbaiki bikin shock 😱",
-   "terbit": "2026-04-01T11:06:19Z",
-   "privacy": "public",
-   "durasi": "PT33S",
-   "views": 3,
    "likes": 0,
    "komen": 0
   }
