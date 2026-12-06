@@ -1,8 +1,28 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-06T11:52:22.431590Z",
+ "updated": "2026-12-06T12:23:22.933832Z",
  "videos": [
+  {
+   "id": "d00UzVym9SU",
+   "judul": "BSU 2026 Dipotong: Rp900 Ribu Jadi Rp600 Ribu #Shorts",
+   "terbit": "2026-12-06T12:13:28Z",
+   "privacy": "public",
+   "durasi": "PT1M7S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
+  {
+   "id": "Nh9FhGe_KA4",
+   "judul": "BSU 2026 Dipotong: Rp900 Ribu Jadi Rp600 Ribu",
+   "terbit": "2026-12-06T12:10:13Z",
+   "privacy": "unlisted",
+   "durasi": "PT1M7S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "3JG8b9isLtc",
    "judul": "Harta Jokowi vs Prabowo: Beda Hampir 20 Kali",
@@ -380,26 +400,6 @@
    "privacy": "public",
    "durasi": "PT33S",
    "views": 3,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "8a6xpqLBb5w",
-   "judul": "Taman petualangan ini kelihatan seru… tapi ada yang bikin deg-degan 😨",
-   "terbit": "2026-04-01T08:06:02Z",
-   "privacy": "public",
-   "durasi": "PT25S",
-   "views": 2,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "9xkcIZFWZ6o",
-   "judul": "Orang ini kelihatannya biasa… tapi ternyata jenius banget 🤯",
-   "terbit": "2026-04-01T05:04:26Z",
-   "privacy": "public",
-   "durasi": "PT22S",
-   "views": 2,
    "likes": 0,
    "komen": 0
   }
