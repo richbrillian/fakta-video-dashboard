@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-07T11:38:13.750437Z",
+ "updated": "2026-12-07T12:09:12.660350Z",
  "videos": [
+  {
+   "id": "PI3X37aJV_4",
+   "judul": "Rp 400 T Bocor Tiap Tahun? #Shorts #Shorts",
+   "terbit": "2026-12-07T12:08:13Z",
+   "privacy": "public",
+   "durasi": "PT1M9S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "a4xIvhS7EOs",
    "judul": "BUMN Dipangkas: 1.074 Jadi 70 Perusahaan #Shorts",
    "terbit": "2026-12-07T08:06:41Z",
    "privacy": "public",
    "durasi": "PT1M10S",
-   "views": 156,
+   "views": 176,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT19S",
    "views": 3,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "RfRc_lypDhg",
-   "judul": "Teknik ini bikin dagangan langsung laris… trik sederhana tapi ampuh 🔥",
-   "terbit": "2026-04-02T08:06:03Z",
-   "privacy": "public",
-   "durasi": "PT22S",
-   "views": 2,
    "likes": 0,
    "komen": 0
   }
