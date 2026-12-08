@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-08T13:59:16.225673Z",
+ "updated": "2026-12-08T14:30:16.528502Z",
  "videos": [
+  {
+   "id": "aalePMoeXOw",
+   "judul": "Prabowo Sebut Ada yang Bayar Kerusuhan, Ini Rekaman Aslinya #Shorts",
+   "terbit": "2026-12-08T14:28:56Z",
+   "privacy": "public",
+   "durasi": "PT2M4S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "6FamDwSh24c",
    "judul": "Baru 1,5 dari 100 Gigawatt, Target Panel Surya Bahlil #Shorts",
@@ -19,7 +29,7 @@
    "terbit": "2026-12-08T12:08:29Z",
    "privacy": "public",
    "durasi": "PT1M5S",
-   "views": 103,
+   "views": 120,
    "likes": 0,
    "komen": 0
   },
@@ -149,7 +159,7 @@
    "terbit": "2026-12-06T08:47:58Z",
    "privacy": "public",
    "durasi": "PT1M6S",
-   "views": 28,
+   "views": 30,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT22S",
    "views": 9,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "GRUrCBob_PU",
-   "judul": "Cuma teriak di sini… air sungai langsung naik 😨",
-   "terbit": "2026-04-03T15:06:15Z",
-   "privacy": "public",
-   "durasi": "PT25S",
-   "views": 1,
    "likes": 0,
    "komen": 0
   }
