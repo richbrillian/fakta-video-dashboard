@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-13T10:44:31.956301Z",
+ "updated": "2026-12-13T11:15:29.470324Z",
  "videos": [
+  {
+   "id": "LFSIf_PJxSQ",
+   "judul": "430 BUMN Ditutup, Prabowo Klaim Hemat Rp50 Triliun #Shorts",
+   "terbit": "2026-12-13T11:11:42Z",
+   "privacy": "public",
+   "durasi": "PT1M13S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "k-UzCtS9i94",
    "judul": "Rp5 Triliun untuk Papua, Wapres Baru Mau ke Wamena #Shorts",
@@ -19,7 +29,7 @@
    "terbit": "2026-12-13T05:19:12Z",
    "privacy": "public",
    "durasi": "PT1M11S",
-   "views": 119,
+   "views": 163,
    "likes": 0,
    "komen": 0
   },
@@ -29,7 +39,7 @@
    "terbit": "2026-12-13T02:39:12Z",
    "privacy": "public",
    "durasi": "PT1M10S",
-   "views": 210,
+   "views": 236,
    "likes": 2,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT23S",
    "views": 4,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "Lsx1eTfiI5I",
-   "judul": "Katanya makin kerja keras makin kaya… tapi kenyataannya? 😳",
-   "terbit": "2026-04-06T05:04:20Z",
-   "privacy": "public",
-   "durasi": "PT20S",
-   "views": 1,
    "likes": 0,
    "komen": 0
   }
