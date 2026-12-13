@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-13T08:09:29.745587Z",
+ "updated": "2026-12-13T08:40:29.151389Z",
  "videos": [
+  {
+   "id": "k-UzCtS9i94",
+   "judul": "Rp5 Triliun untuk Papua, Wapres Baru Mau ke Wamena #Shorts",
+   "terbit": "2026-12-13T08:15:22Z",
+   "privacy": "public",
+   "durasi": "PT1M9S",
+   "views": 72,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "Gnybqb4DAZs",
    "judul": "Keracunan MBG Turun Drastis? Angkanya Mana #Shorts",
@@ -59,7 +69,7 @@
    "terbit": "2026-12-11T06:20:24Z",
    "privacy": "public",
    "durasi": "PT57S",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "komen": 0
   },
@@ -381,16 +391,6 @@
    "durasi": "PT20S",
    "views": 1,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "ndn0pmLHmgM",
-   "judul": "Mobil ini dibuat cuma dari balon… hasilnya bikin ga percaya 🤯",
-   "terbit": "2026-04-06T01:08:12Z",
-   "privacy": "public",
-   "durasi": "PT25S",
-   "views": 7,
-   "likes": 1,
    "komen": 0
   }
  ]
