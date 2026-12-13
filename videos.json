@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-13T05:03:30.126581Z",
+ "updated": "2026-12-13T05:34:31.136828Z",
  "videos": [
+  {
+   "id": "Gnybqb4DAZs",
+   "judul": "Keracunan MBG Turun Drastis? Angkanya Mana #Shorts",
+   "terbit": "2026-12-13T05:19:12Z",
+   "privacy": "public",
+   "durasi": "PT1M11S",
+   "views": 46,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "GUmtNu3MdGY",
    "judul": "540 Ribu Rumah Baru, Kata Prabowo: Angkanya Sempat Berubah #Shorts",
@@ -381,16 +391,6 @@
    "durasi": "PT25S",
    "views": 7,
    "likes": 1,
-   "komen": 0
-  },
-  {
-   "id": "1lZb4K_Cg18",
-   "judul": "Ular ini terjebak di jaring… proses penyelamatannya bikin tegang 😨",
-   "terbit": "2026-04-05T15:06:11Z",
-   "privacy": "public",
-   "durasi": "PT29S",
-   "views": 1,
-   "likes": 0,
    "komen": 0
   }
  ]
