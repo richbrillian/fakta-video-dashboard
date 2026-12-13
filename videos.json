@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-13T01:57:30.786647Z",
+ "updated": "2026-12-13T02:28:29.615820Z",
  "videos": [
+  {
+   "id": "YWWF9xFKgx8",
+   "judul": "540 Ribu Rumah Baru, Kata Prabowo: Angkanya Sempat Berubah #Shorts",
+   "terbit": "2026-12-13T02:23:16Z",
+   "privacy": "public",
+   "durasi": "PT1M15S",
+   "views": 3,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "8RgKa9D4GQs",
    "judul": "Tengkulak Untung Rp300 Triliun Setahun, Kata Prabowo #Shorts",
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT26S",
    "views": 1,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "s-Il52p1A64",
-   "judul": "Trik sulap ini kelihatan mustahil… tapi nyata 🤯",
-   "terbit": "2026-04-05T08:05:55Z",
-   "privacy": "public",
-   "durasi": "PT23S",
-   "views": 4,
    "likes": 0,
    "komen": 0
   }
