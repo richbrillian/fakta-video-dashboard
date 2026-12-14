@@ -1,7 +1,7 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-14T19:18:37.179258Z",
+ "updated": "2026-12-14T19:49:44.212340Z",
  "videos": [
   {
    "id": "vyMa7c6DmCQ",
@@ -9,7 +9,7 @@
    "terbit": "2026-12-14T11:31:48Z",
    "privacy": "public",
    "durasi": "PT1M12S",
-   "views": 190,
+   "views": 221,
    "likes": 2,
    "komen": 0
   },
@@ -19,7 +19,7 @@
    "terbit": "2026-12-14T08:18:51Z",
    "privacy": "public",
    "durasi": "PT1M",
-   "views": 21,
+   "views": 23,
    "likes": 0,
    "komen": 0
   },
@@ -89,7 +89,7 @@
    "terbit": "2026-12-13T02:39:12Z",
    "privacy": "public",
    "durasi": "PT1M10S",
-   "views": 266,
+   "views": 271,
    "likes": 2,
    "komen": 0
   },
@@ -99,7 +99,7 @@
    "terbit": "2026-12-13T02:23:16Z",
    "privacy": "public",
    "durasi": "PT1M15S",
-   "views": 203,
+   "views": 207,
    "likes": 3,
    "komen": 0
   },
