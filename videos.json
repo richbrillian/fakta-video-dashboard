@@ -1,8 +1,38 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-19T08:37:33.129380Z",
+ "updated": "2026-12-19T09:09:51.626279Z",
  "videos": [
+  {
+   "id": "jORa0UfikMc",
+   "judul": "Pigai Rancang Siaran Natal Nasional 2026 ke 514 Kabupaten/Kota #Shorts",
+   "terbit": "2026-12-19T09:02:40Z",
+   "privacy": "private",
+   "durasi": "PT20S",
+   "views": 2,
+   "likes": 0,
+   "komen": 0
+  },
+  {
+   "id": "lyFs_nwN0jc",
+   "judul": "Kejaksaan Siapkan 46 Jaksa untuk Sidang Kasus Judol Hayam Wuruk #Shorts",
+   "terbit": "2026-12-19T08:54:38Z",
+   "privacy": "private",
+   "durasi": "PT27S",
+   "views": 23,
+   "likes": 0,
+   "komen": 0
+  },
+  {
+   "id": "3tRA6QV7AHw",
+   "judul": "RI-AS Teken 7 Kerja Sama Rp62,56 Triliun, dari Energi sampai Pertahanan #Shorts",
+   "terbit": "2026-12-19T08:49:09Z",
+   "privacy": "private",
+   "durasi": "PT45S",
+   "views": 32,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "vyMa7c6DmCQ",
    "judul": "Dua Orang Dekat Jokowi Diperiksa Polisi, Jokowi Tetap Bantah Terlibat #Shorts",
@@ -361,36 +391,6 @@
    "durasi": "PT52S",
    "views": 76,
    "likes": 1,
-   "komen": 0
-  },
-  {
-   "id": "6QgbwjDvtgY",
-   "judul": "Gembok Ini Terkunci 443 Tahun, Kodenya Baru Terpecahkan 😳",
-   "terbit": "2026-12-06T07:36:34Z",
-   "privacy": "public",
-   "durasi": "PT55S",
-   "views": 1329,
-   "likes": 17,
-   "komen": 0
-  },
-  {
-   "id": "1q4Jdjrsl70",
-   "judul": "Komputer dari Sel Otak Manusia? Princeton Sudah Bikin #Shorts",
-   "terbit": "2026-12-06T07:29:55Z",
-   "privacy": "unlisted",
-   "durasi": "PT41S",
-   "views": 0,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "CCmv33eOWmI",
-   "judul": "Dari Mana Listrik PLN Sampai ke Rumahmu?",
-   "terbit": "2026-10-31T15:12:01Z",
-   "privacy": "public",
-   "durasi": "PT1M3S",
-   "views": 2,
-   "likes": 0,
    "komen": 0
   }
  ]
