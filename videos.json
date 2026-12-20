@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-20T20:41:33.289775Z",
+ "updated": "2026-12-20T21:13:04.016430Z",
  "videos": [
+  {
+   "id": "YBam9SY88IE",
+   "judul": "Prabowo Gelar Rapat Natal Tahun Baru di Hambalang #Shorts",
+   "terbit": "2026-12-20T20:55:08Z",
+   "privacy": "public",
+   "durasi": "PT50S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "pJaBVh1K2u4",
    "judul": "Enji Anak Eks Kapolri Terancam 15 Tahun Penjara #Shorts",
@@ -29,7 +39,7 @@
    "terbit": "2026-12-19T12:11:13Z",
    "privacy": "public",
    "durasi": "PT32S",
-   "views": 212,
+   "views": 211,
    "likes": 0,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M6S",
    "views": 113,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "5SJJ96nVO9I",
-   "judul": "Mulai 18 Desember Truk Besar Dilarang Jalan — Ini Pengecualiannya",
-   "terbit": "2026-12-06T08:27:21Z",
-   "privacy": "public",
-   "durasi": "PT1M6S",
-   "views": 97,
    "likes": 0,
    "komen": 0
   }
