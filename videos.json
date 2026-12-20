@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-20T11:49:33.726610Z",
+ "updated": "2026-12-20T12:54:08.545074Z",
  "videos": [
+  {
+   "id": "c92bxSp5QkM",
+   "judul": "Menteri LH Tanam Pohon Simbolik Cikuray #Shorts",
+   "terbit": "2026-12-20T12:19:09Z",
+   "privacy": "public",
+   "durasi": "PT36S",
+   "views": 388,
+   "likes": 3,
+   "komen": 0
+  },
   {
    "id": "fPvXZAbsd-I",
    "judul": "KAI Commuter Catat 20 Perjalanan Bogor Terlambat #Shorts",
@@ -381,16 +391,6 @@
    "durasi": "PT1M2S",
    "views": 81,
    "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "s4HubHNmVq8",
-   "judul": "Subsidi Upah 2026: Rp600 Ribu, Kamu Dapat Nggak?",
-   "terbit": "2026-12-06T07:50:22Z",
-   "privacy": "public",
-   "durasi": "PT39S",
-   "views": 102,
-   "likes": 0,
    "komen": 0
   }
  ]
