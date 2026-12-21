@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-21T09:43:18.697060Z",
+ "updated": "2026-12-21T10:15:08.113044Z",
  "videos": [
+  {
+   "id": "EAJw6Rt9Zhg",
+   "judul": "Menteri LH Tanam Pohon Simbolik Cikuray #Shorts",
+   "terbit": "2026-12-21T09:53:29Z",
+   "privacy": "public",
+   "durasi": "PT36S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "F-neqS96OPc",
    "judul": "202 Batas Tanah Disengketakan #Shorts",
    "terbit": "2026-12-21T09:03:39Z",
    "privacy": "public",
    "durasi": "PT32S",
-   "views": 329,
+   "views": 456,
    "likes": 1,
    "komen": 0
   },
@@ -19,8 +29,8 @@
    "terbit": "2026-12-21T08:07:52Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 477,
-   "likes": 4,
+   "views": 666,
+   "likes": 5,
    "komen": 0
   },
   {
@@ -49,7 +59,7 @@
    "terbit": "2026-12-20T20:55:08Z",
    "privacy": "public",
    "durasi": "PT50S",
-   "views": 484,
+   "views": 486,
    "likes": 2,
    "komen": 0
   },
@@ -59,7 +69,7 @@
    "terbit": "2026-12-20T18:29:09Z",
    "privacy": "public",
    "durasi": "PT19S",
-   "views": 118,
+   "views": 119,
    "likes": 0,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M3S",
    "views": 52,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "E59afK7BjsE",
-   "judul": "3 Level Orang Pas Pindahan, Kamu Yang Mana? 😭 #Shorts",
-   "terbit": "2026-12-06T14:22:11Z",
-   "privacy": "unlisted",
-   "durasi": "PT51S",
-   "views": 1,
    "likes": 0,
    "komen": 0
   }
