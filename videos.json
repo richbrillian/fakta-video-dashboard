@@ -1,16 +1,26 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-21T11:19:25.808231Z",
+ "updated": "2026-12-21T11:50:26.612658Z",
  "videos": [
+  {
+   "id": "1g6c5ltbD3k",
+   "judul": "Kejagung Tetapkan Tersangka Alkes Kaltim #Shorts",
+   "terbit": "2026-12-21T11:42:56Z",
+   "privacy": "public",
+   "durasi": "PT35S",
+   "views": 19,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "O1qk39QcR7E",
    "judul": "203 Akta Kematian Hilang #Shorts",
    "terbit": "2026-12-21T10:44:15Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 371,
-   "likes": 1,
+   "views": 718,
+   "likes": 5,
    "komen": 0
   },
   {
@@ -29,7 +39,7 @@
    "terbit": "2026-12-21T09:03:39Z",
    "privacy": "public",
    "durasi": "PT32S",
-   "views": 627,
+   "views": 641,
    "likes": 2,
    "komen": 0
   },
@@ -39,7 +49,7 @@
    "terbit": "2026-12-21T08:07:52Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 670,
+   "views": 835,
    "likes": 4,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M10S",
    "views": 178,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "Mo6ecGwyFFQ",
-   "judul": "5 Juta Lapangan Kerja vs Data BPS #Shorts",
-   "terbit": "2026-12-07T08:01:27Z",
-   "privacy": "public",
-   "durasi": "PT1M7S",
-   "views": 85,
    "likes": 0,
    "komen": 0
   }
