@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-21T15:23:01.549036Z",
+ "updated": "2026-12-21T15:55:13.079430Z",
  "videos": [
+  {
+   "id": "yuODMjvPMCs",
+   "judul": "Komisi VII Dorong Vokasi Poltekpar Dukung Pariwisata #Shorts",
+   "terbit": "2026-12-21T15:27:20Z",
+   "privacy": "public",
+   "durasi": "PT35S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "9w93PQbD3P4",
    "judul": "204 Ahli Waris Menolak #Shorts",
@@ -19,7 +29,7 @@
    "terbit": "2026-12-21T12:14:34Z",
    "privacy": "public",
    "durasi": "PT35S",
-   "views": 54,
+   "views": 57,
    "likes": 0,
    "komen": 0
   },
@@ -29,7 +39,7 @@
    "terbit": "2026-12-21T11:42:56Z",
    "privacy": "public",
    "durasi": "PT35S",
-   "views": 261,
+   "views": 259,
    "likes": 0,
    "komen": 0
   },
@@ -69,7 +79,7 @@
    "terbit": "2026-12-21T08:07:52Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 877,
+   "views": 882,
    "likes": 3,
    "komen": 0
   },
@@ -381,16 +391,6 @@
    "durasi": "PT1M9S",
    "views": 5,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "LXPBc3XkoPs",
-   "judul": "I Called My Wife Useless — Then I Found Her Cleaning Uniform at 2 A.M. #Shorts",
-   "terbit": "2026-12-07T12:22:27Z",
-   "privacy": "public",
-   "durasi": "PT1M",
-   "views": 464,
-   "likes": 2,
    "komen": 0
   }
  ]
