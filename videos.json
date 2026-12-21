@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-21T08:40:17.494619Z",
+ "updated": "2026-12-21T09:11:59.786744Z",
  "videos": [
+  {
+   "id": "F-neqS96OPc",
+   "judul": "202 Batas Tanah Disengketakan #Shorts",
+   "terbit": "2026-12-21T09:03:39Z",
+   "privacy": "public",
+   "durasi": "PT32S",
+   "views": 96,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "kfEXlnYn5tk",
    "judul": "201 Duet Tanya Jawab Follow 2Detik #Shorts",
    "terbit": "2026-12-21T08:07:52Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 274,
+   "views": 375,
    "likes": 2,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "unlisted",
    "durasi": "PT51S",
    "views": 1,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "d00UzVym9SU",
-   "judul": "BSU 2026 Dipotong: Rp900 Ribu Jadi Rp600 Ribu #Shorts",
-   "terbit": "2026-12-06T12:13:28Z",
-   "privacy": "public",
-   "durasi": "PT1M7S",
-   "views": 44,
    "likes": 0,
    "komen": 0
   }
