@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-21T14:19:38.226489Z",
+ "updated": "2026-12-21T14:51:49.232027Z",
  "videos": [
+  {
+   "id": "9w93PQbD3P4",
+   "judul": "204 Ahli Waris Menolak #Shorts",
+   "terbit": "2026-12-21T14:37:23Z",
+   "privacy": "public",
+   "durasi": "PT30S",
+   "views": 185,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "Ctgaw8gk29U",
    "judul": "Komisi VII Dorong Vokasi Poltekpar Dukung Pariwisata #Shorts",
@@ -19,7 +29,7 @@
    "terbit": "2026-12-21T11:42:56Z",
    "privacy": "public",
    "durasi": "PT35S",
-   "views": 224,
+   "views": 237,
    "likes": 0,
    "komen": 0
   },
@@ -29,7 +39,7 @@
    "terbit": "2026-12-21T10:44:15Z",
    "privacy": "public",
    "durasi": "PT31S",
-   "views": 1067,
+   "views": 1074,
    "likes": 5,
    "komen": 0
   },
@@ -199,7 +209,7 @@
    "terbit": "2026-12-13T23:12:27Z",
    "privacy": "public",
    "durasi": "PT1M",
-   "views": 54,
+   "views": 55,
    "likes": 0,
    "komen": 0
   },
@@ -381,16 +391,6 @@
    "durasi": "PT1M",
    "views": 464,
    "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "PI3X37aJV_4",
-   "judul": "Rp 400 T Bocor Tiap Tahun? #Shorts #Shorts",
-   "terbit": "2026-12-07T12:08:13Z",
-   "privacy": "public",
-   "durasi": "PT1M9S",
-   "views": 437,
-   "likes": 0,
    "komen": 0
   }
  ]
