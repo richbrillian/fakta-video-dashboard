@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-22T09:04:18.613566Z",
+ "updated": "2026-12-22T09:35:20.215613Z",
  "videos": [
+  {
+   "id": "DZUbo7iuU_U",
+   "judul": "206 Sertifikat Orang Tua Meninggal #Shorts",
+   "terbit": "2026-12-22T09:19:11Z",
+   "privacy": "public",
+   "durasi": "PT28S",
+   "views": 204,
+   "likes": 2,
+   "komen": 0
+  },
   {
    "id": "aDhCEClNzPc",
    "judul": "205 Girik Jadi Sertifikat #Shorts",
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M9S",
    "views": 3,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "9PpsOJf_Suo",
-   "judul": "Kurang 140 Ribu Dokter, Prabowo Mau Bangun 10 Fakultas Kedokteran Baru #Shorts #Shorts",
-   "terbit": "2026-12-08T02:02:57Z",
-   "privacy": "public",
-   "durasi": "PT1M15S",
-   "views": 23,
    "likes": 0,
    "komen": 0
   }
