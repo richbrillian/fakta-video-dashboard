@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-22T00:12:28.774138Z",
+ "updated": "2026-12-22T00:43:28.679604Z",
  "videos": [
+  {
+   "id": "aDhCEClNzPc",
+   "judul": "205 Girik Jadi Sertifikat #Shorts",
+   "terbit": "2026-12-22T00:15:09Z",
+   "privacy": "public",
+   "durasi": "PT29S",
+   "views": 235,
+   "likes": 3,
+   "komen": 0
+  },
   {
    "id": "yuODMjvPMCs",
    "judul": "Komisi VII Dorong Vokasi Poltekpar Dukung Pariwisata #Shorts",
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M15S",
    "views": 23,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "PA_LjLiuUek",
-   "judul": "Pejabat Dicopot Gara-gara Sampah? Ini Angka di Balik PSEL Palembang #Shorts",
-   "terbit": "2026-12-07T16:43:02Z",
-   "privacy": "public",
-   "durasi": "PT1M9S",
-   "views": 5,
    "likes": 0,
    "komen": 0
   }
