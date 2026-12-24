@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-23T23:44:21.798473Z",
+ "updated": "2026-12-24T00:15:17.576602Z",
  "videos": [
+  {
+   "id": "tdxRU1AxfI8",
+   "judul": "209 Jual Waris Tanpa Balik Nama #Shorts",
+   "terbit": "2026-12-24T00:13:58Z",
+   "privacy": "public",
+   "durasi": "PT25S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "JIom0jUEGGo",
    "judul": "Prabowo di G20, Hendri: Upaya Perbaiki Kepercayaan #Shorts",
@@ -189,7 +199,7 @@
    "terbit": "2026-12-20T18:29:09Z",
    "privacy": "public",
    "durasi": "PT19S",
-   "views": 119,
+   "views": 118,
    "likes": 0,
    "komen": 0
   },
@@ -380,16 +390,6 @@
    "privacy": "public",
    "durasi": "PT1M11S",
    "views": 18,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "2FiRTOWFe-8",
-   "judul": "6,9 GWh Mulai Jalan: Pabrik Baterai Rp12,3 T di Karawang #Shorts",
-   "terbit": "2026-12-09T10:18:50Z",
-   "privacy": "public",
-   "durasi": "PT1M13S",
-   "views": 67,
    "likes": 0,
    "komen": 0
   }
