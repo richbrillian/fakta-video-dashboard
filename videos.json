@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-25T00:33:14.175860Z",
+ "updated": "2026-12-25T01:04:14.573476Z",
  "videos": [
+  {
+   "id": "uDr_9XETu2A",
+   "judul": "211 Ajb Hilang #Shorts",
+   "terbit": "2026-12-25T00:46:59Z",
+   "privacy": "public",
+   "durasi": "PT26S",
+   "views": 203,
+   "likes": 1,
+   "komen": 0
+  },
   {
    "id": "6fS8GcxkcZk",
    "judul": "Yusril: Suntik Mati Dilarang Hukum #Shorts",
@@ -119,7 +129,7 @@
    "terbit": "2026-12-21T15:27:20Z",
    "privacy": "public",
    "durasi": "PT35S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "komen": 0
   },
@@ -391,16 +401,6 @@
    "durasi": "PT1M",
    "views": 137,
    "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "Kjsz5eUm_A8",
-   "judul": "Di Sidang PBB, Prabowo Umumkan Rencana Tanggul Laut Raksasa #Shorts",
-   "terbit": "2026-12-12T07:21:18Z",
-   "privacy": "public",
-   "durasi": "PT59S",
-   "views": 40,
-   "likes": 0,
    "komen": 0
   }
  ]
