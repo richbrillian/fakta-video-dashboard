@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-25T12:27:15.603980Z",
+ "updated": "2026-12-25T12:58:15.177165Z",
  "videos": [
+  {
+   "id": "jq4NxNukcJ0",
+   "judul": "Fadli Zon Dorong Kerja Sama Permuseuman RI-Sri Lanka #Shorts",
+   "terbit": "2026-12-25T12:47:51Z",
+   "privacy": "public",
+   "durasi": "PT39S",
+   "views": 2,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "6xP2QncaLFM",
    "judul": "212 Sertifikat Hilang #Shorts",
@@ -59,7 +69,7 @@
    "terbit": "2026-12-24T02:22:06Z",
    "privacy": "public",
    "durasi": "PT41S",
-   "views": 12,
+   "views": 14,
    "likes": 0,
    "komen": 0
   },
@@ -69,7 +79,7 @@
    "terbit": "2026-12-24T00:13:58Z",
    "privacy": "public",
    "durasi": "PT25S",
-   "views": 868,
+   "views": 869,
    "likes": 1,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT1M11S",
    "views": 481,
-   "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "GUmtNu3MdGY",
-   "judul": "540 Ribu Rumah Baru, Kata Prabowo: Angkanya Sempat Berubah #Shorts",
-   "terbit": "2026-12-13T02:39:12Z",
-   "privacy": "public",
-   "durasi": "PT1M10S",
-   "views": 269,
    "likes": 2,
    "komen": 0
   }
