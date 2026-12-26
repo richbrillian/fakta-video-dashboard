@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-26T01:53:17.705846Z",
+ "updated": "2026-12-26T02:24:14.700802Z",
  "videos": [
+  {
+   "id": "7MMzoagC6Hs",
+   "judul": "Nadal Jadikan Akademi Proyek Global, Lombok Masuk Ekspansi #Shorts",
+   "terbit": "2026-12-26T02:07:59Z",
+   "privacy": "public",
+   "durasi": "PT46S",
+   "views": 6,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "U-1yeIXjJRI",
    "judul": "213 Cek Keaslian Sertifikat #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT1M13S",
    "views": 201,
    "likes": 1,
-   "komen": 0
-  },
-  {
-   "id": "k-UzCtS9i94",
-   "judul": "Rp5 Triliun untuk Papua, Wapres Baru Mau ke Wamena #Shorts",
-   "terbit": "2026-12-13T08:15:22Z",
-   "privacy": "public",
-   "durasi": "PT1M9S",
-   "views": 107,
-   "likes": 0,
    "komen": 0
   }
  ]
