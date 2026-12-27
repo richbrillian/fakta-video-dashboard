@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T09:55:06.053949Z",
+ "updated": "2026-12-27T10:26:05.562721Z",
  "videos": [
+  {
+   "id": "d317yb8WAAk",
+   "judul": "127,78 Juta Orang Diproyeksikan Berperjalanan Natal #Shorts",
+   "terbit": "2026-12-27T10:23:52Z",
+   "privacy": "public",
+   "durasi": "PT35S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "u1hf3ik1Pcc",
    "judul": "214 Sertifikat Ganda #Shorts",
    "terbit": "2026-12-27T09:35:32Z",
    "privacy": "public",
    "durasi": "PT24S",
-   "views": 118,
+   "views": 116,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT1M",
    "views": 241,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "I1-7dk1i9W4",
-   "judul": "Stok BBM 20 Hari, Bahlil Janji Harga Tak Naik sampai 31 Desember #Shorts",
-   "terbit": "2026-12-13T23:12:27Z",
-   "privacy": "public",
-   "durasi": "PT1M",
-   "views": 56,
    "likes": 0,
    "komen": 0
   }
