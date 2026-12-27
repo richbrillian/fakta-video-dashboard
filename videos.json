@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T13:32:07.491044Z",
+ "updated": "2026-12-27T14:03:05.482154Z",
  "videos": [
+  {
+   "id": "PRFTxOH-Zsk",
+   "judul": "Polri Bongkar Sindikat Narkoba di Sumsel, 30 Orang Diringkus #Shorts",
+   "terbit": "2026-12-27T13:35:39Z",
+   "privacy": "public",
+   "durasi": "PT35S",
+   "views": 37,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "fq9ioydu3z0",
    "judul": "216 Rumah Warisan Kpr #Shorts",
@@ -49,7 +59,7 @@
    "terbit": "2026-12-27T09:35:32Z",
    "privacy": "public",
    "durasi": "PT24S",
-   "views": 136,
+   "views": 154,
    "likes": 0,
    "komen": 0
   },
@@ -391,16 +401,6 @@
    "durasi": "PT45S",
    "views": 34,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "vyMa7c6DmCQ",
-   "judul": "Dua Orang Dekat Jokowi Diperiksa Polisi, Jokowi Tetap Bantah Terlibat #Shorts",
-   "terbit": "2026-12-14T11:31:48Z",
-   "privacy": "public",
-   "durasi": "PT1M12S",
-   "views": 230,
-   "likes": 2,
    "komen": 0
   }
  ]
