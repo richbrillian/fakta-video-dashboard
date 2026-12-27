@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T09:24:06.239004Z",
+ "updated": "2026-12-27T09:55:06.053949Z",
  "videos": [
+  {
+   "id": "u1hf3ik1Pcc",
+   "judul": "214 Sertifikat Ganda #Shorts",
+   "terbit": "2026-12-27T09:35:32Z",
+   "privacy": "public",
+   "durasi": "PT24S",
+   "views": 118,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "7MMzoagC6Hs",
    "judul": "Nadal Jadikan Akademi Proyek Global, Lombok Masuk Ekspansi #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT1M",
    "views": 56,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "LFSIf_PJxSQ",
-   "judul": "430 BUMN Ditutup, Prabowo Klaim Hemat Rp50 Triliun #Shorts",
-   "terbit": "2026-12-13T11:11:42Z",
-   "privacy": "public",
-   "durasi": "PT1M13S",
-   "views": 201,
-   "likes": 1,
    "komen": 0
   }
  ]
