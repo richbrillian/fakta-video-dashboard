@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T11:59:06.482222Z",
+ "updated": "2026-12-27T12:30:12.086422Z",
  "videos": [
+  {
+   "id": "SshFEYtd0AE",
+   "judul": "Prabowo Terima 20 Akademisi Ekonomi di Hambalang #Shorts",
+   "terbit": "2026-12-27T11:59:34Z",
+   "privacy": "public",
+   "durasi": "PT24S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "0qiJPEljJgk",
    "judul": "215 Tanah Di Kawasan Hutan #Shorts",
    "terbit": "2026-12-27T11:11:34Z",
    "privacy": "public",
    "durasi": "PT30S",
-   "views": 186,
+   "views": 182,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT1M",
    "views": 32,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "EkKgngBhbfY",
-   "judul": "Kapolri Siap Pecat 1.000 Polisi, Kepercayaan Publik Jadi Modal Utama #Shorts",
-   "terbit": "2026-12-14T05:21:38Z",
-   "privacy": "public",
-   "durasi": "PT1M3S",
-   "views": 115,
    "likes": 0,
    "komen": 0
   }
