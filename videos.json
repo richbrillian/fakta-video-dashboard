@@ -1,15 +1,25 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T12:30:12.086422Z",
+ "updated": "2026-12-27T13:01:05.670002Z",
  "videos": [
+  {
+   "id": "fq9ioydu3z0",
+   "judul": "216 Rumah Warisan Kpr #Shorts",
+   "terbit": "2026-12-27T12:47:28Z",
+   "privacy": "public",
+   "durasi": "PT28S",
+   "views": 180,
+   "likes": 1,
+   "komen": 0
+  },
   {
    "id": "SshFEYtd0AE",
    "judul": "Prabowo Terima 20 Akademisi Ekonomi di Hambalang #Shorts",
    "terbit": "2026-12-27T11:59:34Z",
    "privacy": "public",
    "durasi": "PT24S",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "komen": 0
   },
@@ -19,7 +29,7 @@
    "terbit": "2026-12-27T11:11:34Z",
    "privacy": "public",
    "durasi": "PT30S",
-   "views": 182,
+   "views": 186,
    "likes": 0,
    "komen": 0
   },
@@ -391,16 +401,6 @@
    "durasi": "PT1M12S",
    "views": 230,
    "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "9Y3CjK8Pr8U",
-   "judul": "Investasi Rp5.500 T Masuk, Hilirisasi Prabowo Dipangkas Jadi 10 Tahun #Shorts",
-   "terbit": "2026-12-14T08:18:51Z",
-   "privacy": "public",
-   "durasi": "PT1M",
-   "views": 32,
-   "likes": 0,
    "komen": 0
   }
  ]
