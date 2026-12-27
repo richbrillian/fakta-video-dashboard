@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-27T10:57:05.991855Z",
+ "updated": "2026-12-27T11:28:05.890839Z",
  "videos": [
+  {
+   "id": "0qiJPEljJgk",
+   "judul": "215 Tanah Di Kawasan Hutan #Shorts",
+   "terbit": "2026-12-27T11:11:34Z",
+   "privacy": "public",
+   "durasi": "PT30S",
+   "views": 178,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "d317yb8WAAk",
    "judul": "127,78 Juta Orang Diproyeksikan Berperjalanan Natal #Shorts",
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT1M3S",
    "views": 115,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "AbO9-UquKiM",
-   "judul": "Tiap Desa Wajib Tanam 80 Pohon, Target 5,4 Juta Pohon PDIP #Shorts",
-   "terbit": "2026-12-14T02:25:20Z",
-   "privacy": "public",
-   "durasi": "PT1M",
-   "views": 241,
    "likes": 0,
    "komen": 0
   }
