@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-28T12:51:09.327077Z",
+ "updated": "2026-12-28T14:25:10.642759Z",
  "videos": [
+  {
+   "id": "394IpvBxKYE",
+   "judul": "Prabowo Sebut RSUP Jayapura Setara RS Terbaik di Jawa #Shorts",
+   "terbit": "2026-12-28T13:07:10Z",
+   "privacy": "public",
+   "durasi": "PT33S",
+   "views": 22,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "dDGuXkvTUSc",
    "judul": "218 Sertifikat Elektronik #Shorts",
@@ -179,7 +189,7 @@
    "terbit": "2026-12-24T02:22:06Z",
    "privacy": "public",
    "durasi": "PT41S",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "komen": 0
   },
@@ -391,16 +401,6 @@
    "durasi": "PT36S",
    "views": 1014,
    "likes": 7,
-   "komen": 0
-  },
-  {
-   "id": "fPvXZAbsd-I",
-   "judul": "KAI Commuter Catat 20 Perjalanan Bogor Terlambat #Shorts",
-   "terbit": "2026-12-19T12:11:13Z",
-   "privacy": "public",
-   "durasi": "PT32S",
-   "views": 212,
-   "likes": 0,
    "komen": 0
   }
  ]
