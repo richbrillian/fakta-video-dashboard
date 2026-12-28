@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-28T07:37:06.585054Z",
+ "updated": "2026-12-28T10:15:08.522463Z",
  "videos": [
+  {
+   "id": "dDGuXkvTUSc",
+   "judul": "218 Sertifikat Elektronik #Shorts",
+   "terbit": "2026-12-28T09:19:30Z",
+   "privacy": "public",
+   "durasi": "PT28S",
+   "views": 28,
+   "likes": 1,
+   "komen": 0
+  },
   {
    "id": "Hcf7KSzZ64s",
    "judul": "DPR Minta Bongkar Jaringan Percaloan Hajar Aswad #Shorts",
@@ -19,7 +29,7 @@
    "terbit": "2026-12-28T00:47:33Z",
    "privacy": "public",
    "durasi": "PT32S",
-   "views": 261,
+   "views": 275,
    "likes": 1,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT32S",
    "views": 212,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "jORa0UfikMc",
-   "judul": "Pigai Rancang Siaran Natal Nasional 2026 ke 514 Kabupaten/Kota #Shorts",
-   "terbit": "2026-12-19T09:02:40Z",
-   "privacy": "private",
-   "durasi": "PT20S",
-   "views": 2,
    "likes": 0,
    "komen": 0
   }
