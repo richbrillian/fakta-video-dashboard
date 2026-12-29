@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-29T00:46:05.959666Z",
+ "updated": "2026-12-29T01:17:14.596986Z",
  "videos": [
+  {
+   "id": "6aJzyNYchgg",
+   "judul": "219 Biaya Balik Nama Waris #Shorts",
+   "terbit": "2026-12-29T00:50:47Z",
+   "privacy": "public",
+   "durasi": "PT29S",
+   "views": 138,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "394IpvBxKYE",
    "judul": "Prabowo Sebut RSUP Jayapura Setara RS Terbaik di Jawa #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT19S",
    "views": 118,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "c92bxSp5QkM",
-   "judul": "Menteri LH Tanam Pohon Simbolik Cikuray #Shorts",
-   "terbit": "2026-12-20T12:19:09Z",
-   "privacy": "public",
-   "durasi": "PT36S",
-   "views": 1014,
-   "likes": 7,
    "komen": 0
   }
  ]
