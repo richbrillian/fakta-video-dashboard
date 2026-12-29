@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-29T09:04:07.341627Z",
+ "updated": "2026-12-29T09:35:07.198320Z",
  "videos": [
+  {
+   "id": "0LsxrIh4KEc",
+   "judul": "220 Tanah Wakaf Dijual Lagi #Shorts",
+   "terbit": "2026-12-29T09:06:47Z",
+   "privacy": "public",
+   "durasi": "PT26S",
+   "views": 145,
+   "likes": 2,
+   "komen": 0
+  },
   {
    "id": "6aJzyNYchgg",
    "judul": "219 Biaya Balik Nama Waris #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT50S",
    "views": 505,
    "likes": 2,
-   "komen": 0
-  },
-  {
-   "id": "pJaBVh1K2u4",
-   "judul": "Enji Anak Eks Kapolri Terancam 15 Tahun Penjara #Shorts",
-   "terbit": "2026-12-20T18:29:09Z",
-   "privacy": "public",
-   "durasi": "PT19S",
-   "views": 118,
-   "likes": 0,
    "komen": 0
   }
  ]
