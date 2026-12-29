@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-29T12:41:06.192217Z",
+ "updated": "2026-12-29T13:12:06.189641Z",
  "videos": [
+  {
+   "id": "1no2-FfKmLs",
+   "judul": "Prabowo Tinjau Kampung Nelayan Merah Putih di Tual #Shorts",
+   "terbit": "2026-12-29T12:50:46Z",
+   "privacy": "public",
+   "durasi": "PT43S",
+   "views": 7,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "0LsxrIh4KEc",
    "judul": "220 Tanah Wakaf Dijual Lagi #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT25S",
    "views": 172,
    "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "YBam9SY88IE",
-   "judul": "Prabowo Gelar Rapat Natal Tahun Baru di Hambalang #Shorts",
-   "terbit": "2026-12-20T20:55:08Z",
-   "privacy": "public",
-   "durasi": "PT50S",
-   "views": 505,
-   "likes": 2,
    "komen": 0
   }
  ]
