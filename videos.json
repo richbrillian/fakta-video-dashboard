@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-30T02:06:20.916206Z",
+ "updated": "2026-12-30T03:08:20.430541Z",
  "videos": [
+  {
+   "id": "oiGn-JF1WMM",
+   "judul": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana #Shorts",
+   "terbit": "2026-12-30T02:09:54Z",
+   "privacy": "public",
+   "durasi": "PT19S",
+   "views": 44,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "1no2-FfKmLs",
    "judul": "Prabowo Tinjau Kampung Nelayan Merah Putih di Tual #Shorts",
@@ -259,7 +269,7 @@
    "terbit": "2026-12-23T02:10:58Z",
    "privacy": "public",
    "durasi": "PT42S",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "komen": 0
   },
@@ -390,16 +400,6 @@
    "privacy": "public",
    "durasi": "PT46S",
    "views": 52,
-   "likes": 0,
-   "komen": 0
-  },
-  {
-   "id": "Xpkk75eKVHo",
-   "judul": "Enji Anak Eks Kapolri Jadi Tersangka Senpi Ilegal #Shorts",
-   "terbit": "2026-12-21T05:26:32Z",
-   "privacy": "public",
-   "durasi": "PT25S",
-   "views": 172,
    "likes": 0,
    "komen": 0
   }
