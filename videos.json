@@ -1,8 +1,18 @@
 {
  "channel": "FaktaUnikID",
  "channelId": "UCxT3k6JrwnPek2M3xTRDmwQ",
- "updated": "2026-12-31T01:52:20.412939Z",
+ "updated": "2026-12-31T02:23:20.549506Z",
  "videos": [
+  {
+   "id": "VIoXf9Dgqog",
+   "judul": "Gibran Berhenti Jadi Wakil Presiden, MPR Isi Kosong #Shorts",
+   "terbit": "2026-12-31T02:09:54Z",
+   "privacy": "public",
+   "durasi": "PT56S",
+   "views": 0,
+   "likes": 0,
+   "komen": 0
+  },
   {
    "id": "oiGn-JF1WMM",
    "judul": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana #Shorts",
@@ -391,16 +401,6 @@
    "durasi": "PT31S",
    "views": 888,
    "likes": 3,
-   "komen": 0
-  },
-  {
-   "id": "IXkBzwVPAsU",
-   "judul": "Prabowo Tekankan Keselamatan Rakyat Hadapi Cuaca Ekstrem Jelang Nataru #Shorts",
-   "terbit": "2026-12-21T07:06:34Z",
-   "privacy": "public",
-   "durasi": "PT46S",
-   "views": 52,
-   "likes": 0,
    "komen": 0
   }
  ]
